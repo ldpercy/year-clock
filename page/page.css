@@ -134,6 +134,10 @@ fieldset.colourScheme {
 }
 
 
+.ui-panel {
+	--panel-shadow-light:	var(--accent-colour);
+}
+
 
 #dialog-appInfo {
 	&::backdrop { background-image:  url('./dialog-backdrop.svg'); }
