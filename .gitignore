@@ -1,0 +1,8 @@
+### Secondary editors
+
+# eclipse
+.project
+.settings
+
+# kdev
+*.kdev4

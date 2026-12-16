@@ -1,3 +1,7 @@
+/*
+**	view-clock.js
+*/
+
 import { HTMLApp } from "../[html-common]/module/HTMLApp.js";
 import { ui } from './view-html-ui.js';
 import * as dates from "./Dates.js";

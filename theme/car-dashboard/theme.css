@@ -4,6 +4,9 @@
 
 
 svg.yearclock {
+	--colour-scheme: 'light';
+
+
 	background-color:#111f;
 	--body: #222f;
 	--backing-colour: #555;

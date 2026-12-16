@@ -1,9 +1,10 @@
 /*
-** car-dashboard night
+**	car-dashboard night
 */
 
 
 svg.yearclock {
+	--colour-scheme: 'dark';
 
 	background-color:#0a0a0aff;
 	--backing-colour: #333;
