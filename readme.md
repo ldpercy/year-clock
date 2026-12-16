@@ -156,6 +156,7 @@ Detail in the [task/](<./[task]/>) directory.
 
 ### Currently working on
 
+* 'Proper' light/dark scheme switching + improvements
 * A solar theme that demonstrates moon phases
 * Transition to [Temporal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal)
 * Dynamic/interactive elements
@@ -164,6 +165,7 @@ Detail in the [task/](<./[task]/>) directory.
 
 ### Recently completed
 
+* Update for project data
 * Update to common styles
 * Bring in `html-common` submodule
 * Conversion to HTTP-only and JS modules

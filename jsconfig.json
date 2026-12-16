@@ -1,7 +1,7 @@
 {
 	"compilerOptions": {
 		"checkJs": true,
-		"target": "es2024",
-		"module": "es2022"
+		"target": "esnext",
+		"module": "esnext"
 	}
 }
